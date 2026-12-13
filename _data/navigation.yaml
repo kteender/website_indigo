@@ -1,0 +1,9 @@
+- name: HOME
+  link: /
+  permalink: /
+- name: REVIEWS
+  link: /reviews.html
+  permalink: /reviews
+- name: ABOUT
+  link: /about.html
+  permalink: /about
